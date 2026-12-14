@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Khulegu, full-stack developer. Khulegu Tumennast, computer science student in Taiwan, from Mongolia." width="100%">
 </picture>
 
-I build software from the database to the interface, and I'm open to any  ** internship or job where i can learn and work **.
+I build software from the database to the interface, and I'm open to any  **internship or job where i can learn and work with**.
 
 **[Portfolio](https://khulegu1025-ui.github.io/Main-Portfolio/)** &nbsp;&nbsp; **[Résumé](https://khulegu1025-ui.github.io/Main-Portfolio/Resume.pdf)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/khulgee-tumnee-0a177a3b5)** &nbsp;&nbsp; **[Email](mailto:khulegu.tumennast@gmail.com)**
 
