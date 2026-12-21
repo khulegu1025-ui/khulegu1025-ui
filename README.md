@@ -5,7 +5,7 @@
 
 I build software from the database to the interface, and I'm open to any **internship or job where I can learn and contribute**.
 
-***[Portfolio](https://khulegu1025-ui.github.io/Main-Portfolio/)*** &nbsp;&nbsp; **[Résumé](https://khulegu1025-ui.github.io/Main-Portfolio/Resume.pdf)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/khulgee-tumnee-0a177a3b5)** &nbsp;&nbsp; **[Email](mailto:khulegu.tumennast@gmail.com)**
+## [***Portfolio***](https://khulegu1025-ui.github.io/Main-Portfolio/) &nbsp;&nbsp; ***[Resume](https://khulegu1025-ui.github.io/Main-Portfolio/Resume.pdf)*** &nbsp;&nbsp; ***[LinkedIn](https://www.linkedin.com/in/khulgee-tumnee-0a177a3b5)*** &nbsp;&nbsp; ***[Email](mailto:khulegu.tumennast@gmail.com)***
 
 ## Selected work
 
