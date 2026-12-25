@@ -55,4 +55,4 @@ I build software from the database to the interface, and I'm open to any **inter
 - **IT Development Intern, Lever Education** (June to July 2026). Designed interface components in Figma, built front-end modules and ran QA testing for [lever.mn](https://lever.mn), an IELTS practice portal.
 - **B.S. Computer Science, Asia University**, Taiwan (2025 to 2029).
 - **Software Engineering diploma, National Academy of Information Technology**, Mongolia (2023). One of 2 graduates from a group of 150, with 100/100 in Algorithm Design and Analysis.
-- **Languages:** Mongolian (native), English (C1), Mandarin (learning).
+- **Languages:** Mongolian (native), English (C1), Mandarin (beginner).
